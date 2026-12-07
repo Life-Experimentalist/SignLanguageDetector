@@ -167,3 +167,7 @@ The landing page at `https://sign.vkrishna04.me` is served from the `docs/` fold
 Apache License 2.0. See [LICENSE.md](LICENSE.md).
 
 Anonymous telemetry (a single view-counter ping per page load) is sent via [CFlair-Counter](https://github.com/Life-Experimentalist/CFlair-Counter). Set `DISABLE_ANONYMOUS_TELEMETRY=true` in `.env` to opt out. Training quality matters — better capture conditions produce better predictions. The dataset builder automatically skips frames without detectable hand landmarks and frames flagged as too blurry.
+
+---
+
+Built by [Krishna GSVV](https://vkrishna04.me). Project page: [vkrishna04.me/projects/signlanguagedetector](https://vkrishna04.me/projects/signlanguagedetector).
