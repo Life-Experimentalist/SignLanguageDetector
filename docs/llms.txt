@@ -1,0 +1,10 @@
+# Sign Language Detector
+
+> Sign Language Detector is an end-to-end sign language recognition project, from collecting images to real-time predictions in the browser.
+
+You collect images, build a dataset, train a classifier and serve predictions from webcam hand landmarks. It uses MediaPipe hand landmarks with a RandomForest classifier. It also has a REST endpoint, so the model can be used outside the demo interface.
+
+## Links
+
+- [Live site](https://sign.vkrishna04.me/)
+- [GitHub repository](https://github.com/Life-Experimentalist/SignLanguageDetector)
