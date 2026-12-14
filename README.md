@@ -171,3 +171,5 @@ Anonymous telemetry (a single view-counter ping per page load) is sent via [CFla
 ---
 
 Built by [Krishna GSVV](https://vkrishna04.me). Project page: [vkrishna04.me/projects/signlanguagedetector](https://vkrishna04.me/projects/signlanguagedetector).
+
+More projects: https://vkrishna04.me/projects
