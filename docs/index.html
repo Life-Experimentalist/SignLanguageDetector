@@ -178,7 +178,7 @@
               <span class="dot dot-green"></span>
               <span class="code-title">terminal</span>
             </div>
-            <pre><code><span class="cm"># clone the repo</span>
+            <!--email_off--><pre><code><span class="cm"># clone the repo</span>
 git clone https://github.com/Life-Experimentalist/SignLanguageDetector
 cd SignLanguageDetector
 
@@ -190,7 +190,7 @@ cd SignLanguageDetector
 <span class="hi">uv run train</span>
 
 <span class="cm"># headless REST API — no browser needed</span>
-curl -F "image=@hand.jpg" http://localhost:5000/api/predict</code></pre>
+curl -F "image=@hand.jpg" http://localhost:5000/api/predict</code></pre><!--/email_off-->
           </div>
         </div>
       </section>
@@ -361,9 +361,9 @@ curl -F "image=@hand.jpg" http://localhost:5000/api/predict</code></pre>
           <article>
             <p class="step-tag">Multipart</p>
             <h3>File Upload</h3>
-            <pre><code>curl -X POST http://localhost:5000/api/predict \
+            <!--email_off--><pre><code>curl -X POST http://localhost:5000/api/predict \
   -F "image=@hand.jpg" \
-  -F "show_landmarks=false"</code></pre>
+  -F "show_landmarks=false"</code></pre><!--/email_off-->
           </article>
           <article>
             <p class="step-tag">JSON</p>
